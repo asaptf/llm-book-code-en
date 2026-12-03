@@ -39,7 +39,7 @@ func ffn(_ x: [Double]) -> [Double] {
 }
 
 // Show the shape of the GELU activation.
-print("GELU softly suppresses negatives:")
+print("GELU smoothly attenuates negative inputs:")
 for x in [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0] {
     print("  gelu(\(String(format: "%+.1f", x))) = \(String(format: "%+.3f", gelu(x)))")
 }

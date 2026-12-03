@@ -14,7 +14,7 @@ let nEmbd = 128
 let nHead = 4
 let nLayer = 4
 let blockSize = 64
-let vocabSize = 65          // roughly this many unique characters in the Shakespeare sample
+let vocabSize = 60          // unique characters in the built-in Shakespeare sample
 let mlpHidden = 4 * nEmbd   // the classic ×4 FFN expansion
 
 // Linear layer: inDim*outDim weights + (optionally) outDim biases.

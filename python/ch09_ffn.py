@@ -50,7 +50,7 @@ def rounded(x):
 
 
 # Show the shape of the GELU activation.
-print("GELU softly suppresses negatives:")
+print("GELU smoothly attenuates negative inputs:")
 for x in [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]:
     print(f"  gelu({x:+.1f}) = {gelu(x):+.3f}")
 

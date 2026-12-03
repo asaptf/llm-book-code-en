@@ -12,7 +12,7 @@ n_embd = 128
 n_head = 4
 n_layer = 4
 block_size = 64
-vocab_size = 65            # roughly this many unique characters in the Shakespeare sample
+vocab_size = 60            # unique characters in the built-in Shakespeare sample
 mlp_hidden = 4 * n_embd    # the classic ×4 FFN expansion
 
 
