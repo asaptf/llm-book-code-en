@@ -1,8 +1,14 @@
-# How LLMs Work — Book Source Code
+<p align="center"><img src="images/cover.png" width="280" alt="Cover of How LLMs Work, Edition 2.0"></p>
 
-Source code for the book **"How LLMs Work: From Zero to Your Own Transformer"** by Andrey Sapunov — the **English edition**.
+<h1 align="center">How LLMs Work</h1>
 
-📚 **Get the book on Amazon:** [amazon.com/dp/B0H7BPJLHC](https://www.amazon.com/dp/B0H7BPJLHC)
+<p align="center"><b>Code for the book</b> by Andrey Sapunov · Edition 2.0</p>
+
+<p align="center"><a href="https://github.com/asaptf/llm-book-code-ru">Русский</a> · <b>English</b> · <a href="https://github.com/asaptf/llm-book-code-es">Español</a></p>
+
+<p align="center"><a href="https://www.amazon.com/dp/B0H7BPJLHC"><b>Get the book on Amazon</b></a></p>
+
+Examples from "How LLMs Work: From Tokens to Reasoning Models and Agents", the English edition, [available on Amazon](https://www.amazon.com/dp/B0H7BPJLHC). Comments and program output are in English.
 
 This repository contains the small, self-contained code listings from the book — runnable Swift examples that illustrate each chapter's ideas. The full mini-GPT model and the RAG project live in a separate repository: [github.com/asaptf/swift-language-models](https://github.com/asaptf/swift-language-models). The Russian-edition listings are at [github.com/asaptf/llm-book-code-ru](https://github.com/asaptf/llm-book-code-ru).
 
