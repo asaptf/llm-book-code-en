@@ -63,6 +63,16 @@ Each file begins with a comment explaining what it does, and most print a short,
 
 ---
 
+## Python versions
+
+The [`python/`](python/) folder has the same examples in plain Python 3, with no third-party packages. Their output matches the Swift versions character for character, so the book's text works for both.
+
+```bash
+python3 python/ch05_softmax_loss.py
+```
+
+---
+
 ## Going further
 
 - **The full mini-GPT** (Part V of the book) is built on Apple's **MLX** framework and requires a Mac on Apple Silicon. It lives in [swift-language-models](https://github.com/asaptf/swift-language-models) under `mini-gpt/`.
